@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Ubuntu Home Lab</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #0f172a; color: #f8fafc; margin: 0; display: flex; justify-content: center; align-items: center; height: 100vh; }
+        .card { background: #1e293b; padding: 2rem; border-radius: 1rem; box-shadow: 0 10px 25px rgba(0,0,0,0.5); text-align: center; border: 1px solid #334155; max-width: 400px; width: 90%; }
+        h1 { color: #38bdf8; margin-bottom: 0.5rem; }
+        p { color: #94a3b8; line-height: 1.6; }
+        .status-badge { background: #065f46; color: #34d399; padding: 5px 12px; border-radius: 20px; font-size: 0.8rem; font-weight: bold; display: inline-block; margin-bottom: 20px; }
+        .services { text-align: left; margin-top: 20px; background: #0f172a; padding: 15px; border-radius: 8px; }
+        .service-item { display: flex; align-items: center; margin-bottom: 10px; font-size: 0.9rem; }
+        .dot { height: 8px; width: 8px; background-color: #38bdf8; border-radius: 50%; display: inline-block; margin-right: 10px; }
+        footer { margin-top: 20px; font-size: 0.7rem; color: #64748b; }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <div class="status-badge">● SERVER ONLINE</div>
+        <h1>Home Lab Node 01</h1>
+        <p>A self-hosted environment running on <strong>Ubuntu Server</strong>. Managed via SSH and Cockpit.</p>
+        
+        <div class="services">
+            <div class="service-item"><span class="dot"></span> Pi-hole (DNS Sinkhole)</div>
+            <div class="service-item"><span class="dot"></span> Apache2 (Web Server)</div>
+            <div class="service-item"><span class="dot"></span> Cloudflare Tunnel</div>
+            <div class="service-item"><span class="dot"></span> Cockpit (Admin Portal)</div>
+        </div>
+
+        <footer>Built by a Future IT Professional | 2025</footer>
+    </div>
+</body>
+</html>
